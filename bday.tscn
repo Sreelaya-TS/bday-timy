@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://buw35qmoowlba"]
+
+[ext_resource type="Script" uid="uid://cmq8s1i7tsx83" path="res://control.gd" id="1_2gebd"]
+[ext_resource type="Texture2D" uid="uid://bfjixla2valk5" path="res://assets/shiro.png" id="2_v0w4n"]
+[ext_resource type="Script" uid="uid://04h2kggneq73" path="res://shiro.gd" id="3_v0w4n"]
+
+[node name="Control" type="Control" unique_id=1788425777]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=647878363]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Container" type="Container" parent="." unique_id=1752861852]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_2gebd")
+
+[node name="Shiro" type="Sprite2D" parent="." unique_id=847966190]
+position = Vector2(443, 362)
+scale = Vector2(3.274999, 3.1375)
+texture = ExtResource("2_v0w4n")
+script = ExtResource("3_v0w4n")
+
+[node name="Button" type="Button" parent="." unique_id=1170316425]
+layout_mode = 0
+offset_left = 81.0
+offset_top = 80.0
+offset_right = 305.0
+offset_bottom = 184.0
+
+[connection signal="pressed" from="Button" to="Container" method="_on_button_pressed"]
+[connection signal="pressed" from="Button" to="Shiro" method="_on_button_pressed"]
