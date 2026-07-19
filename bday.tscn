@@ -27,6 +27,8 @@ scale = Vector2(3.274999, 3.1375)
 texture = ExtResource("2_v0w4n")
 script = ExtResource("3_v0w4n")
 
+[node name="Timer" type="Timer" parent="Shiro" unique_id=1133021103]
+
 [node name="Button" type="Button" parent="." unique_id=1170316425]
 layout_mode = 0
 offset_left = 81.0
